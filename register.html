@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация — FoodMarket</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <span class="logo-text gradient-text">FoodMarket</span>
+      <img src="images/favicon.png" alt="FoodMarket" class="logo-img">
+    </a>
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Меню</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+      <div class="user-actions">
+        <a href="cart.html" class="cart-icon">🛒 <span class="cart-count">0</span></a>
+        <a href="login.html" class="btn-outline">Войти</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="contacts-section" style="padding-top:120px;">
+    <div class="container" style="max-width:500px;">
+      <h1 class="section-title">Регистрация</h1>
+      <form class="contact-form" action="index.html" method="get">
+        <div class="form-group"><input type="text" placeholder="Ваше имя" required></div>
+        <div class="form-group"><input type="email" placeholder="Email" required></div>
+        <div class="form-group"><input type="tel" placeholder="Телефон"></div>
+        <div class="form-group"><input type="password" placeholder="Пароль" required></div>
+        <div class="form-group"><input type="password" placeholder="Подтверждение пароля" required></div>
+        <div class="form-group checkbox">
+          <label class="agreement">
+            <input type="checkbox" required>
+            <span>Я согласен с условиями использования</span>
+          </label>
+        </div>
+        <button type="submit" class="btn btn-primary">Зарегистрироваться</button>
+      </form>
+      <p style="text-align:center;margin-top:20px;">Уже есть аккаунт? <a href="login.html">Войти</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>FoodMarket</h4>
+        <p>Доставка вкусной еды с 2020 года. Готовим с любовью!</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Меню</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <ul>
+          <li>+7 (999) 123-45-67</li>
+          <li>info@foodmarket.ru</li>
+          <li>г. Москва, ул. Гастрономическая, 15</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Мы в соцсетях</h4>
+        <div class="social-links">
+          <a href="#">VK</a>
+          <a href="#">Telegram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2020–2026 FoodMarket. Все права защищены.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="scroll-top" aria-label="Наверх">↑</a>
+
+</body>
+</html>
