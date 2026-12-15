@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Пицца Маргарита — FoodMarket</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <span class="logo-text gradient-text">FoodMarket</span>
+      <img src="images/favicon.png" alt="FoodMarket" class="logo-img">
+    </a>
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html" class="active">Меню</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+      <div class="user-actions">
+        <a href="cart.html" class="cart-icon">🛒 <span class="cart-count">3</span></a>
+        <a href="login.html" class="btn-outline">Войти</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main style="padding-top:120px;">
+  <div class="container">
+    <div style="margin-bottom:24px;">
+      <a href="index.html">Главная</a> → <a href="catalog.html">Каталог</a> → <a href="catalog.html">Пицца</a> → <span>Пицца Маргарита</span>
+    </div>
+
+    <div class="product-detail" style="background:#fff;border-radius:24px;padding:30px;margin-bottom:30px;display:flex;gap:40px;flex-wrap:wrap;">
+      <div style="flex:1;min-width:250px;">
+        <img src="images/pizzamargherita.jpg" alt="Пицца Маргарита" style="border-radius:20px;width:100%;">
+      </div>
+      <div style="flex:1;min-width:250px;">
+        <h1>Пицца Маргарита</h1>
+        <div style="display:inline-block;background:#f0f0f0;padding:5px 12px;border-radius:20px;font-size:14px;margin:15px 0;">Пицца</div>
+        <div style="font-size:32px;font-weight:800;color:#e67e22;margin:20px 0;">450 ₽</div>
+        <div style="color:#4caf50;margin-bottom:20px;">● В наличии</div>
+        <div style="background:#f9f9f9;padding:15px;border-radius:12px;margin-bottom:25px;">
+          <div>Бесплатная доставка при заказе от 1500 ₽</div>
+          <div>Доставка 45-60 минут</div>
+          <div>Самовывоз: сегодня с 12:00</div>
+        </div>
+        <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap;">
+          <div style="display:flex;align-items:center;border:1px solid #ddd;border-radius:40px;overflow:hidden;">
+            <button style="width:40px;height:40px;background:#f5f5f5;border:none;font-size:18px;">-</button>
+            <input type="number" value="1" style="width:50px;height:40px;text-align:center;border:none;">
+            <button style="width:40px;height:40px;background:#f5f5f5;border:none;font-size:18px;">+</button>
+          </div>
+          <a href="cart.html" class="btn-add-to-cart" style="width:auto;padding:12px 32px;">В корзину</a>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:#fff;border-radius:24px;padding:30px;margin-bottom:30px;">
+      <h3>О блюде</h3>
+      <p style="margin:15px 0;">Классическая итальянская пицца с томатным соусом, моцареллой и базиликом.</p>
+      <h3>Состав</h3>
+      <ul style="margin:15px 0 0 20px;">
+        <li>Свежие продукты высокого качества</li>
+        <li>Приготовлено по оригинальному рецепту</li>
+        <li>Без консервантов и искусственных добавок</li>
+      </ul>
+    </div>
+
+    <div style="background:#fff;border-radius:24px;padding:30px;margin-bottom:30px;">
+      <h2 class="section-title" style="margin-bottom:25px;">Похожие блюда</h2>
+      <div class="products-grid">
+        <div class="product-card">
+          <img src="images/ppizzapepperoni.jpg" alt="Пицца Пепперони">
+          <div class="product-info">
+            <h3>Пицца Пепперони</h3>
+            <div class="product-price">520 ₽</div>
+            <a href="product.html" class="btn-add-to-cart">Подробнее</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="images/roll-philadelphia.jpg" alt="Роллы Филадельфия">
+          <div class="product-info">
+            <h3>Роллы Филадельфия</h3>
+            <div class="product-price">580 ₽</div>
+            <a href="product.html" class="btn-add-to-cart">Подробнее</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="images/burger-hamburger.jpg" alt="Гамбургер">
+          <div class="product-info">
+            <h3>Гамбургер</h3>
+            <div class="product-price">350 ₽</div>
+            <a href="product.html" class="btn-add-to-cart">Подробнее</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>FoodMarket</h4>
+        <p>Доставка вкусной еды с 2020 года. Готовим с любовью!</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Меню</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <ul>
+          <li>+7 (999) 123-45-67</li>
+          <li>info@foodmarket.ru</li>
+          <li>г. Москва, ул. Гастрономическая, 15</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Мы в соцсетях</h4>
+        <div class="social-links">
+          <a href="#">VK</a>
+          <a href="#">Telegram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2020–2026 FoodMarket. Все права защищены.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="scroll-top" aria-label="Наверх">↑</a>
+
+</body>
+</html>
