@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodMarket — Доставка вкусной еды</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <span class="logo-text gradient-text">FoodMarket</span>
+      <img src="images/favicon.png" alt="FoodMarket" class="logo-img">
+    </a>
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="index.html" class="active">Главная</a></li>
+        <li><a href="catalog.html">Меню</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+      <div class="user-actions">
+        <a href="cart.html" class="cart-icon">🛒 <span class="cart-count">3</span></a>
+        <a href="login.html" class="btn-outline">Войти</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero-slider">
+    <div class="css-slider">
+      <input type="radio" name="slider" id="slide1" checked>
+      <input type="radio" name="slider" id="slide2">
+      <input type="radio" name="slider" id="slide3">
+
+      <div class="slides">
+        <div class="slide s1">
+          <div class="slide-content">
+            <h2>Свежая итальянская пицца</h2>
+            <p>Традиционные рецепты и лучшие ингредиенты</p>
+            <a href="catalog.html" class="btn btn-primary">Заказать</a>
+          </div>
+          <img src="images/slide-pizza.jpg" alt="Пицца">
+        </div>
+        <div class="slide s2">
+          <div class="slide-content">
+            <h2>Японские суши и роллы</h2>
+            <p>Свежая рыба, авторские рецепты</p>
+            <a href="catalog.html" class="btn btn-primary">В меню</a>
+          </div>
+          <img src="images/slide-sushi.jpg" alt="Суши">
+        </div>
+        <div class="slide s3">
+          <div class="slide-content">
+            <h2>Горячие бургеры</h2>
+            <p>Сочная говядина, свежие овощи</p>
+            <a href="catalog.html" class="btn btn-primary">Выбрать</a>
+          </div>
+          <img src="images/slide-burger.jpg" alt="Бургер">
+        </div>
+      </div>
+
+      <div class="slider-dots">
+        <label for="slide1" class="dot"></label>
+        <label for="slide2" class="dot"></label>
+        <label for="slide3" class="dot"></label>
+      </div>
+    </div>
+  </section>
+
+  <section class="popular-products">
+    <div class="container">
+      <h2 class="section-title">Популярные блюда</h2>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-badge">Хит</div>
+          <img src="images/pizzamargherita.jpg" alt="Пицца Маргарита">
+          <div class="product-info">
+            <h3>Пицца Маргарита</h3>
+            <p class="product-category">Пицца</p>
+            <div class="product-price">450 ₽</div>
+            <a href="cart.html" class="btn-add-to-cart">В корзину</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-badge">Скидка</div>
+          <img src="images/ppizzapepperoni.jpg" alt="Пицца Пепперони">
+          <div class="product-info">
+            <h3>Пицца Пепперони</h3>
+            <p class="product-category">Пицца</p>
+            <div class="product-price"><span class="old-price">650 ₽</span> 520 ₽</div>
+            <a href="cart.html" class="btn-add-to-cart">В корзину</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-badge">Хит</div>
+          <img src="images/roll-philadelphia.jpg" alt="Роллы Филадельфия">
+          <div class="product-info">
+            <h3>Роллы Филадельфия</h3>
+            <p class="product-category">Роллы</p>
+            <div class="product-price">580 ₽</div>
+            <a href="cart.html" class="btn-add-to-cart">В корзину</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-badge">Новинка</div>
+          <img src="images/roll-california.jpg" alt="Роллы Калифорния">
+          <div class="product-info">
+            <h3>Роллы Калифорния</h3>
+            <p class="product-category">Роллы</p>
+            <div class="product-price"><span class="old-price">690 ₽</span> 550 ₽</div>
+            <a href="cart.html" class="btn-add-to-cart">В корзину</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="images/burger-hamburger.jpg" alt="Гамбургер">
+          <div class="product-info">
+            <h3>Гамбургер</h3>
+            <p class="product-category">Бургеры</p>
+            <div class="product-price">350 ₽</div>
+            <a href="cart.html" class="btn-add-to-cart">В корзину</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-badge">Скидка</div>
+          <img src="images/caesar-salad.jpg" alt="Цезарь с курицей">
+          <div class="product-info">
+            <h3>Цезарь с курицей</h3>
+            <p class="product-category">Салаты</p>
+            <div class="product-price"><span class="old-price">450 ₽</span> 380 ₽</div>
+            <a href="cart.html" class="btn-add-to-cart">В корзину</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="images/tiramisu.jpg" alt="Тирамису">
+          <div class="product-info">
+            <h3>Тирамису</h3>
+            <p class="product-category">Десерты</p>
+            <div class="product-price">320 ₽</div>
+            <a href="cart.html" class="btn-add-to-cart">В корзину</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="images/pastacarbonara.jpg" alt="Паста Карбонара">
+          <div class="product-info">
+            <h3>Паста Карбонара</h3>
+            <p class="product-category">Паста</p>
+            <div class="product-price">420 ₽</div>
+            <a href="cart.html" class="btn-add-to-cart">В корзину</a>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:30px;">
+        <a href="catalog.html" class="btn btn-outline">Все блюда</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="promotions">
+    <div class="container">
+      <h2 class="section-title">Акции и предложения</h2>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-info">
+            <h3>Скидка 20% на пиццу</h3>
+            <p class="product-category">При заказе от 1500 ₽</p>
+            <a href="catalog.html" class="btn-add-to-cart">Заказать →</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-info">
+            <h3>Бесплатная доставка</h3>
+            <p class="product-category">При заказе от 2000 ₽</p>
+            <a href="catalog.html" class="btn-add-to-cart">В меню →</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-info">
+            <h3>Подарок к заказу</h3>
+            <p class="product-category">При заказе от 2500 ₽</p>
+            <a href="catalog.html" class="btn-add-to-cart">Выбрать →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>FoodMarket</h4>
+        <p>Доставка вкусной еды с 2020 года. Готовим с любовью!</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Меню</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <ul>
+          <li>+7 (999) 123-45-67</li>
+          <li>info@foodmarket.ru</li>
+          <li>г. Москва, ул. Гастрономическая, 15</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Мы в соцсетях</h4>
+        <div class="social-links">
+          <a href="#">VK</a>
+          <a href="#">Telegram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2020–2026 FoodMarket. Все права защищены.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="scroll-top" aria-label="Наверх">↑</a>
+
+</body>
+</html>
