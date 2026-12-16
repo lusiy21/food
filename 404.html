@@ -1,58 +1,99 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>404 — Страница не найдена | Food Market</title>
-    <meta name="description" content="Страница не найдена на сайте Food Market. Вернитесь на главную или перейдите в меню.">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="img/icon.jpg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Страница не найдена (404) — FoodMarket</title>
+  <meta name="description" content="Страница не найдена — ошибка 404 на сайте FoodMarket. Возможно, блюдо было удалено или ссылка устарела. Вернитесь на главную, откройте меню доставки еды или свяжитесь с нами — мы поможем найти то, что вы искали.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header class="site-header">
-    <div class="site-header-inner">
-        <div class="logo"><a href="index.html" class="logo-link"><img src="img/logo.jpg" alt="Food Market" class="logo-img"></a></div>
-        <nav class="navigation">
-            <a href="index.html" class="nav_link">Главная</a>
-            <a href="catalog.html" class="nav_link">Меню</a>
-            <a href="about.html" class="nav_link">О нас</a>
-            <a href="contacts.html" class="nav_link">Контакты</a>
-            <a href="cart.html" class="nav_link">Корзина</a>
-        </nav>
-    </div>
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <span class="logo-text gradient-text">FoodMarket</span>
+      <img src="images/favicon.png" alt="FoodMarket" class="logo-img">
+    </a>
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Меню</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+      <div class="user-actions">
+        <a href="cart.html" class="cart-icon">🛒 <span class="cart-count">0</span></a>
+        <a href="login.html" class="btn-outline">Войти</a>
+      </div>
+    </nav>
+  </div>
 </header>
 
-<main class="main-content" style="min-height:70vh; display:flex; align-items:center; justify-content:center;">
-    <div style="max-width:700px; text-align:center; padding:40px 20px;">
-        <h1 style="font-size:96px; margin:0; line-height:1; letter-spacing:4px;">404</h1>
-        <p style="font-size:22px; margin:20px 0 10px; font-weight:600;">
-            Страница не найдена
-        </p>
-        <p style="font-size:16px; opacity:0.75; margin-bottom:30px; line-height:1.6;">
-            Возможно, ссылка устарела или страница была перемещена.
-            Вы можете вернуться на главную или в Меню.
-        </p>
-        <div>
-            <a href="index.html"
-               style="display:inline-block; padding:12px 28px; background:#fff; color:#000;
-                      text-decoration:none; border-radius:30px; font-weight:600; margin-right:10px;">
-                На главную
-            </a>
-            <a href="catalog.html"
-               style="display:inline-block; padding:12px 28px; border:1px solid #fff; color:#fff;
-                      text-decoration:none; border-radius:30px; font-weight:600;">
-                В каталог
-            </a>
+<main>
+  <section class="error-404">
+    <div class="container">
+      <div class="error-404-box">
+        <div class="error-404-code">404</div>
+        <h1>Упс! Такой страницы нет</h1>
+        <p>Возможно, блюдо уже съели, ссылка устарела или в адресе опечатка.<br>Давайте вернёмся к вкусному.</p>
+        <div class="error-404-actions">
+          <a href="index.html" class="btn btn-primary">На главную</a>
+          <a href="catalog.html" class="btn btn-outline">В меню</a>
         </div>
+        <div class="error-404-links">
+          <p>Популярные разделы:</p>
+          <a href="catalog.html">Пицца</a>
+          <a href="catalog.html">Роллы</a>
+          <a href="catalog.html">Бургеры</a>
+          <a href="contacts.html">Контакты</a>
+        </div>
+      </div>
     </div>
+  </section>
 </main>
 
-<footer class="site-footer">
-    <div class="site-footer-inner">
-        <div class="footer-bottom"><p>© 2026 Food Market. Все права защищены.</p></div>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>FoodMarket</h4>
+        <p>Доставка вкусной еды с 2020 года. Готовим с любовью!</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Меню</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <ul>
+          <li>+7 (999) 123-45-67</li>
+          <li>info@foodmarket.ru</li>
+          <li>г. Москва, ул. Гастрономическая, 15</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Мы в соцсетях</h4>
+        <div class="social-links">
+          <a href="#">VK</a>
+          <a href="#">Telegram</a>
+        </div>
+      </div>
     </div>
+    <div class="footer-bottom">
+      <p>&copy; 2020–2026 FoodMarket. Все права защищены.</p>
+    </div>
+  </div>
 </footer>
+
+<a href="#" class="scroll-top" aria-label="Наверх">↑</a>
 
 </body>
 </html>
