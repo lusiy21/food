@@ -61,31 +61,35 @@
     <div class="container">
       <h1 class="section-title">Контакты</h1>
 
-      <div class="contacts-grid">
-        <div class="contact-card">
-          <h3>Телефоны</h3>
-          <p><a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
-          <p><a href="tel:+79997654321">+7 (999) 765-43-21</a></p>
-          <span class="card-note">Бесплатно по России</span>
-        </div>
-        <div class="contact-card">
-          <h3>Email</h3>
-          <p><a href="mailto:info@foodmarket.ru">info@foodmarket.ru</a></p>
-          <p><a href="mailto:orders@foodmarket.ru">orders@foodmarket.ru</a></p>
-          <span class="card-note">Отвечаем в течение часа</span>
-        </div>
-        <div class="contact-card">
-          <h3>Адрес</h3>
-          <p>г. Москва, ул. Гастрономическая, 15</p>
-          <p>ТЦ "Гурман", 1 этаж</p>
-          <span class="card-note">Бесплатная парковка</span>
-        </div>
-        <div class="contact-card">
-          <h3>Режим работы</h3>
-          <p>Пн-Пт: 9:00 – 22:00</p>
-          <p>Сб-Вс: 10:00 – 22:00</p>
-          <span class="card-note">Без выходных</span>
-        </div>
+     <div class="contacts-grid" itemscope itemtype="https://schema.org/LocalBusiness">
+  <div class="contact-card">
+    <h3>Телефоны</h3>
+    <p><a href="tel:+79991234567" itemprop="telephone">+7 (999) 123-45-67</a></p>
+    <p><a href="tel:+79997654321">+7 (999) 765-43-21</a></p>
+    <span class="card-note">Бесплатно по России</span>
+  </div>
+  <div class="contact-card">
+    <h3>Email</h3>
+    <p><a href="mailto:info@foodmarket.ru" itemprop="email">info@foodmarket.ru</a></p>
+    <p><a href="mailto:orders@foodmarket.ru">orders@foodmarket.ru</a></p>
+    <span class="card-note">Отвечаем в течение часа</span>
+  </div>
+  <div class="contact-card" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+    <h3>Адрес</h3>
+    <p><span itemprop="streetAddress">г. Москва, ул. Гастрономическая, 15</span></p>
+    <p><span itemprop="addressLocality">Москва</span>, ТЦ "Гурман", 1 этаж</p>
+    <span class="card-note">Бесплатная парковка</span>
+  </div>
+  <div class="contact-card">
+    <h3>Режим работы</h3>
+    <p>Пн-Пт: <span itemprop="openingHours">Mo-Fr 09:00-22:00</span></p>
+    <p>Сб-Вс: <span itemprop="openingHours">Sa-Su 10:00-22:00</span></p>
+    <span class="card-note">Без выходных</span>
+  </div>
+  <meta itemprop="name" content="FoodMarket">
+  <meta itemprop="url" content="https://lusiy21.github.io/foodmarket/">
+  <meta itemprop="image" content="https://lusiy21.github.io/foodmarket/images/favicon.png">
+</div>
       </div>
 
       <div class="contact-form-wrapper">
