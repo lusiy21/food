@@ -1,0 +1,12 @@
+User-agent: *
+Disallow: /admin/
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /images/
+
+User-agent: YandexImages
+Allow: /images/
+
+Sitemap: https://lusiy21.github.io/foodmarket/sitemap.xml
+Sitemap: https://lusiy21.github.io/foodmarket/sitemap-images.xml
