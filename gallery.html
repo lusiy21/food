@@ -1,1 +1,323 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Галерея блюд — FoodMarket</title>
+  <meta name="description" content="Галерея блюд FoodMarket: пицца, роллы, бургеры, паста, салаты, десерты и напитки. Посмотрите, как выглядят наши блюда, и закажите доставку еды на дом в Москве.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+  <!-- OpenGraph -->
+  <meta property="og:title" content="Галерея блюд — FoodMarket">
+  <meta property="og:description" content="Пицца, роллы, бургеры, паста, салаты, десерты и напитки FoodMarket — фото наших блюд.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lusiy21.github.io/foodmarket/gallery.html">
+  <meta property="og:image" content="https://lusiy21.github.io/foodmarket/images/pizzamargherita.jpg">
+
+  <!-- Schema.org ImageGallery -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageGallery",
+    "name": "Галерея блюд FoodMarket",
+    "url": "https://lusiy21.github.io/foodmarket/gallery.html",
+    "image": [
+      "https://lusiy21.github.io/foodmarket/images/pizzamargherita.jpg",
+      "https://lusiy21.github.io/foodmarket/images/ppizzapepperoni.jpg",
+      "https://lusiy21.github.io/foodmarket/images/roll-philadelphia.jpg",
+      "https://lusiy21.github.io/foodmarket/images/roll-california.jpg",
+      "https://lusiy21.github.io/foodmarket/images/burger-hamburger.jpg",
+      "https://lusiy21.github.io/foodmarket/images/caesar-salad.jpg",
+      "https://lusiy21.github.io/foodmarket/images/tiramisu.jpg",
+      "https://lusiy21.github.io/foodmarket/images/pastacarbonara.jpg",
+      "https://lusiy21.github.io/foodmarket/images/pastabolognese.jpg",
+      "https://lusiy21.github.io/foodmarket/images/greeksalad.jpg",
+      "https://lusiy21.github.io/foodmarket/images/hburger-double.jpg",
+      "https://lusiy21.github.io/foodmarket/images/lemonadi.jpg",
+      "https://lusiy21.github.io/foodmarket/images/slide-pizza.jpg",
+      "https://lusiy21.github.io/foodmarket/images/slide-sushi.jpg",
+      "https://lusiy21.github.io/foodmarket/images/slide-burger.jpg"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <span class="logo-text gradient-text">FoodMarket</span>
+      <img src="images/favicon.png" alt="FoodMarket" class="logo-img">
+    </a>
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Меню</a></li>
+        <li><a href="gallery.html" class="active">Галерея</a></li>
+        <li><a href="about.html">О нас</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+      <div class="user-actions">
+        <a href="cart.html" class="cart-icon">🛒 <span class="cart-count">0</span></a>
+        <a href="login.html" class="btn-outline">Войти</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="main-content" style="padding-top:120px;">
+  <h1 class="page-title">Галерея блюд</h1>
+
+  <div class="gallery-grid">
+
+    <div class="gallery-item">
+      <img src="images/pizzamargherita.jpg" alt="Пицца Маргарита" title="Классическая итальянская пицца с моцареллой и базиликом" data-full="images/pizzamargherita.jpg" data-caption="Пицца Маргарита — классика с моцареллой и базиликом">
+      <div class="gallery-caption">Пицца Маргарита</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/ppizzapepperoni.jpg" alt="Пицца Пепперони" title="Пикантная пицца с колбасками пепперони и моцареллой" data-full="images/ppizzapepperoni.jpg" data-caption="Пицца Пепперони — пикантная и сытная">
+      <div class="gallery-caption">Пицца Пепперони</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/roll-philadelphia.jpg" alt="Роллы Филадельфия" title="Нежные роллы с лососем, сливочным сыром и авокадо" data-full="images/roll-philadelphia.jpg" data-caption="Роллы Филадельфия — лосось и сливочный сыр">
+      <div class="gallery-caption">Роллы Филадельфия</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/roll-california.jpg" alt="Роллы Калифорния" title="Популярные роллы с крабом, авокадо и икрой тобико" data-full="images/roll-california.jpg" data-caption="Роллы Калифорния — краб, авокадо, тобико">
+      <div class="gallery-caption">Роллы Калифорния</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/burger-hamburger.jpg" alt="Гамбургер" title="Сочная говяжья котлета, свежие овощи и сыр чеддер" data-full="images/burger-hamburger.jpg" data-caption="Гамбургер — сочная котлета и свежие овощи">
+      <div class="gallery-caption">Гамбургер</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/caesar-salad.jpg" alt="Цезарь с курицей" title="Свежий салат с куриным филе, пармезаном и гренками" data-full="images/caesar-salad.jpg" data-caption="Цезарь с курицей — свежий салат с пармезаном">
+      <div class="gallery-caption">Цезарь с курицей</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/tiramisu.jpg" alt="Тирамису" title="Классический итальянский десерт с кофе и маскарпоне" data-full="images/tiramisu.jpg" data-caption="Тирамису — кофе и маскарпоне">
+      <div class="gallery-caption">Тирамису</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/pastacarbonara.jpg" alt="Паста Карбонара" title="Спагетти с беконом, сливочным соусом и пармезаном" data-full="images/pastacarbonara.jpg" data-caption="Паста Карбонара — бекон и сливочный соус">
+      <div class="gallery-caption">Паста Карбонара</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/pastabolognese.jpg" alt="Паста Болоньезе" title="Спагетти с мясным соусом болоньезе и пармезаном" data-full="images/pastabolognese.jpg" data-caption="Паста Болоньезе — мясной соус и пармезан">
+      <div class="gallery-caption">Паста Болоньезе</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/greeksalad.jpg" alt="Греческий салат" title="Салат с фетой, маслинами и оливковым маслом" data-full="images/greeksalad.jpg" data-caption="Греческий салат — фета, маслины, оливковое масло">
+      <div class="gallery-caption">Греческий салат</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/hburger-double.jpg" alt="Бургер Двойной" title="Две сочные котлеты, двойной сыр и бекон" data-full="images/hburger-double.jpg" data-caption="Бургер Двойной — две котлеты, двойной сыр, бекон">
+      <div class="gallery-caption">Бургер Двойной</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/lemonadi.jpg" alt="Лимонад" title="Освежающий лимонад с лимоном и мятой" data-full="images/lemonadi.jpg" data-caption="Лимонад — лимон и мята">
+      <div class="gallery-caption">Лимонад</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/slide-pizza.jpg" alt="Пицца на слайдере" title="Аппетитная пицца на главной странице FoodMarket" data-full="images/slide-pizza.jpg" data-caption="Пицца на главной — аппетитно и свежо">
+      <div class="gallery-caption">Пицца на слайдере</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/slide-sushi.jpg" alt="Суши и роллы" title="Свежие суши и роллы на главной странице FoodMarket" data-full="images/slide-sushi.jpg" data-caption="Суши и роллы — свежая рыба">
+      <div class="gallery-caption">Суши и роллы</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/slide-burger.jpg" alt="Бургер на слайдере" title="Сочный бургер на главной странице FoodMarket" data-full="images/slide-burger.jpg" data-caption="Бургер на главной — сочно и вкусно">
+      <div class="gallery-caption">Бургер на слайдере</div>
+    </div>
+
+  </div>
+</main>
+
+<!-- Лайтбокс -->
+<div class="lightbox-overlay" id="lightbox">
+  <button class="lightbox-back" id="lightboxBack">← Назад</button>
+  <button class="lightbox-close" id="lightboxClose">×</button>
+  <img id="lightboxImg" src="" alt="">
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>FoodMarket</h4>
+        <p>Доставка вкусной еды с 2020 года. Готовим с любовью!</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Меню</a></li>
+          <li><a href="gallery.html">Галерея</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <ul>
+          <li>+7 (999) 123-45-67</li>
+          <li>info@foodmarket.ru</li>
+          <li>г. Москва, ул. Гастрономическая, 15</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Мы в соцсетях</h4>
+        <div class="social-links">
+          <a href="#">VK</a>
+          <a href="#">Telegram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2020–2026 FoodMarket. Все права защищены.</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  /* --- Галерея --- */
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+  }
+  .gallery-item img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform .25s, box-shadow .25s;
+    display: block;
+  }
+  .gallery-item img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(255,255,255,0.25);
+  }
+  .gallery-caption {
+    margin-top: 8px;
+    font-size: 14px;
+    opacity: .8;
+    text-align: center;
+  }
+  .page-title {
+    text-align: center;
+    margin: 30px 0 10px;
+  }
+
+  /* --- Лайтбокс --- */
+  .lightbox-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.92);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .lightbox-overlay.active { display: flex; }
+  .lightbox-overlay img {
+    max-width: 92vw;
+    max-height: 82vh;
+    border-radius: 10px;
+    box-shadow: 0 0 40px rgba(255,255,255,0.15);
+  }
+  .lightbox-caption {
+    color: #fff;
+    margin-top: 15px;
+    font-size: 18px;
+    text-align: center;
+    padding: 0 20px;
+  }
+  .lightbox-back {
+    position: absolute;
+    top: 20px; left: 20px;
+    padding: 10px 22px;
+    background: #fff;
+    color: #000;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity .2s;
+  }
+  .lightbox-back:hover { opacity: .8; }
+  .lightbox-close {
+    position: absolute;
+    top: 20px; right: 20px;
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    border: none;
+    background: #fff;
+    color: #000;
+    font-size: 26px;
+    cursor: pointer;
+    line-height: 1;
+  }
+  .lightbox-close:hover { opacity: .8; }
+</style>
+
+<script>
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxCaption = document.getElementById('lightboxCaption');
+  const lightboxBack = document.getElementById('lightboxBack');
+  const lightboxClose = document.getElementById('lightboxClose');
+
+  document.querySelectorAll('.gallery-item img').forEach(img => {
+    img.addEventListener('click', () => {
+      lightboxImg.src = img.dataset.full || img.src;
+      lightboxImg.alt = img.alt;
+      lightboxCaption.textContent = img.dataset.caption || img.title || '';
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  function closeLightbox() {
+    lightbox.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  lightboxBack.addEventListener('click', closeLightbox);
+  lightboxClose.addEventListener('click', closeLightbox);
+
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) closeLightbox();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeLightbox();
+  });
+</script>
+
+</body>
+</html>
