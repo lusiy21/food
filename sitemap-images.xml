@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="https://www.yandex.ru/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://lusiy21.github.io/foodmarket/gallery.html</loc>
+
+    <image:image>
+      <image:loc>https://lusiy21.github.io/foodmarket/images/pizzamargherita.jpg</image:loc>
+      <image:title>Пицца Маргарита</image:title>
+      <image:caption>Классическая итальянская пицца с моцареллой и базиликом</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lusiy21.github.io/foodmarket/images/ppizzapepperoni.jpg</image:loc>
+      <image:title>Пицца Пепперони</image:title>
+      <image:caption>Пикантная пицца с колбасками пепперони и моцареллой</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lusiy21.github.io/foodmarket/images/roll-philadelphia.jpg</image:loc>
+      <image:title>Роллы Филадельфия</image:title>
+      <image:caption>Нежные роллы с лососем, сливочным сыром и авокадо</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lusiy21.github.io/foodmarket/images/roll-california.jpg</image:loc>
+      <image:title>Роллы Калифорния</image:title>
+      <image:caption>Популярные роллы с крабом, авокадо и икрой тобико</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lusiy21.github.io/foodmarket/images/burger-hamburger.jpg</image:loc>
+      <image:title>Гамбургер</image:title>
+      <image:caption>Сочная говяжья котлета, свежие овощи и сыр чеддер</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lusiy21.github.io/foodmarket/images/caesar-salad.jpg</image:loc>
+      <image:title>Цезарь с курицей</image:title>
+      <image:caption>Свежий салат с куриным филе, пармезаном и гренками</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lusiy21.github.io/foodmarket/images/tiramisu.jpg</image:loc>
+      <image:title>Тирамису</image:title>
+      <image:caption>Классический итальянский десерт с кофе и маскарпоне</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lusiy21.github.io/foodmarket/images/pastacarbonara.jpg</image:loc>
+      <image:title>Паста Карбонара</image:title>
+      <image:caption>Спагетти с беконом, сливочным соусом и пармезаном</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lusiy21.github.io/foodmarket/images/pastabolognese.jpg</image:loc>
+      <image:title>Паста Болоньезе</image:title>
+      <image:caption>Спагетти с мясным соусом болоньезе и пармезаном</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lusiy21.github.io/foodmarket/images/greeksalad.jpg</image:loc>
+      <image:title>Греческий салат</image:title>
+      <image:caption>Салат с фетой, маслинами и оливковым маслом</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lusiy21.github.io/foodmarket/images/hburger-double.jpg</image:loc>
+      <image:title>Бургер Двойной</image:title>
+      <image:caption>Две сочные котлеты, двойной сыр и бекон</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lusiy21.github.io/foodmarket/images/lemonadi.jpg</image:loc>
+      <image:title>Лимонад</image:title>
+      <image:caption>Освежающий лимонад с лимоном и мятой</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lusiy21.github.io/foodmarket/images/slide-pizza.jpg</image:loc>
+      <image:title>Пицца на слайдере</image:title>
+      <image:caption>Аппетитная пицца на главной странице FoodMarket</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lusiy21.github.io/foodmarket/images/slide-sushi.jpg</image:loc>
+      <image:title>Суши и роллы</image:title>
+      <image:caption>Свежие суши и роллы на главной странице FoodMarket</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://lusiy21.github.io/foodmarket/images/slide-burger.jpg</image:loc>
+      <image:title>Бургер на слайдере</image:title>
+      <image:caption>Сочный бургер на главной странице FoodMarket</image:caption>
+    </image:image>
+
+  </url>
+</urlset>
